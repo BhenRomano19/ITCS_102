@@ -334,13 +334,13 @@ def list_and_dictionaries_Menu():
             print("\nOUTPUT:")
             food={"andoy":"burger", "rosario": "fries", "nokma":"chiken", "sarap":"steak", "hat": "hatdog", "pao":"siopao"}
 
-            print(food[3])
+           
             print(food["pao"])
             for x,y in food.items():
                 print("key ==>",x, "values ==>",y)
             print("\nINPUT:")
             print("food={\"andoy\":\"burger\", \"rosario\": \"fries\", \"nokma\":\"chiken\", \"sarap\":\"steak\", \"hat\": \"hatdog\", \"pao\":\"siopao\"}")
-            print("print(food[3])")
+           
             print("print(food[\"pao\"])")
             print("for x,y in food.items():")
             print("\tprint(\"key ==>\",x, \"values ==>\",y)")
